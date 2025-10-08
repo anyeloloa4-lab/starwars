@@ -1,0 +1,82 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;/* altera como se calculan el ancho y la altura totales de un elemento.*/
+    font-family: sans-serif;
+}
+#contenedor{
+    width:90%;
+    border:1px solid grey;
+    margin:25px auto;
+    padding:10px;
+}
+#cabecera{
+    height:100px;
+    border:1px solid;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+#titulos{
+    padding:5px;
+    width:30%;
+}
+#menu{
+
+    width:70%;
+    height: 100%;
+    align-content: center;
+}
+#menu ul{
+
+    display:flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+#menu ul li{
+    list-style-type: none;
+    margin-bottom: 20px;
+
+}
+#menu ul li a{
+    text-decoration: none;
+    padding:10px;
+    margin:10px;
+}
+#menu ul li a:hover{
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+}
+
+#contenido{
+    border:1px solid grey;
+    margin:10px;
+    height: 400px;
+    overflow-y:scroll;
+    scroll-behavior:smooth;
+}
+#contenido img{
+    width:200px;
+    margin:10px;
+}
+#peliculas{
+
+    margin:10px;
+    padding:20px;
+}
+.films{
+
+    margin:10px;
+    padding:20px;
+}
+.films h3{
+    padding:10px;
+    color: orange;
+}
+.films ul li{
+    margin:10px;
+}
